@@ -1,0 +1,8 @@
+package gitlearning;
+
+public class Utils {
+	public static void greet() {
+		System.out.println("Hello Utils Class");
+	}
+
+}
